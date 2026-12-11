@@ -1,0 +1,5 @@
+model,tahap,akurasi,presisi_makro,recall_makro,f1_makro,recall_siaga
+Gradient Boosting,validasi silang 2023-2025 (rata-rata 5 lipatan),0.903,0.777,0.742,0.738,0.475
+Logistic Regression,validasi silang 2023-2025 (rata-rata 5 lipatan),0.887,0.686,0.784,0.712,0.673
+Gradient Boosting,uji akhir 2026,0.925,0.859,0.85,0.845,0.7
+Logistic Regression,uji akhir 2026,0.925,0.82,0.861,0.839,0.833

@@ -1,0 +1,21 @@
+{
+  "waspada": 1.41,
+  "siaga": 1.57,
+  "fitur": [
+    "muka_laut_maks",
+    "muka_laut_rata",
+    "gelombang_maks",
+    "hujan_total",
+    "angin_maks",
+    "tekanan_rata",
+    "muka_laut_maks_lag1",
+    "muka_laut_maks_lag2",
+    "hujan_3hari",
+    "tekanan_selisih"
+  ],
+  "kelas": [
+    "Normal",
+    "Waspada",
+    "Siaga"
+  ]
+}
