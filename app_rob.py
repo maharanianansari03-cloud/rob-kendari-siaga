@@ -1,12 +1,3 @@
-"""
-Aplikasi demo: Peringatan Dini Rob Pesisir Kendari.
-Model ML (Logistic Regression) memprediksi tingkat siaga besok, lalu aturan IF-THEN dengan
-certainty factor (aturan_cf.py) mengubahnya menjadi status dan rekomendasi tindakan.
-
-Jalankan: streamlit run app_rob.py
-Berkas yang dibutuhkan di folder yang sama: aturan_cf.py, ambang.json,
-data_latih_2023_2025.csv, data_uji_2026.csv
-"""
 import json
 from pathlib import Path
 
@@ -110,7 +101,8 @@ with k1:
     st.dataframe(pd.DataFrame({"Nilai": {LABEL[k]: round(v, 3) for k, v in f.items()}}))
 with k2:
     st.subheader("Prediksi model (besok)")
-    st.bar_chart(pd.DataFrame({"Probabilitas": proba}))
+    urut = {f"{i} {k}": proba[k] for i, k in enumerate(KELAS, 1)}
+    st.bar_chart(pd.DataFrame({"Probabilitas": urut}))
     st.caption("Model: Logistic Regression, dilatih pada data 2023-2025.")
 with k3:
     st.subheader("Keputusan sistem")
