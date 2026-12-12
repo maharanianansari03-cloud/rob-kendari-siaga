@@ -1,7 +1,4 @@
 """
-Komponen AI klasik: penalaran berbasis aturan (IF-THEN) dengan forward chaining
-dan certainty factor (CF), untuk peringatan dini rob pesisir Kendari.
-
 Alur singkat:
 1. Fakta dasar dibentuk dari kondisi hari ini dan probabilitas keluaran model ML
    (probabilitas model dipakai sebagai CF awal fakta prediksi).
@@ -11,9 +8,6 @@ Alur singkat:
    CF hasil aturan = CF aturan x CF premis.
    Beberapa aturan dengan kesimpulan sama digabung: CF = CF1 + CF2 x (1 - CF1).
 4. Keputusan akhir (Normal / Waspada / Siaga) dibaca dari CF kesimpulan level_*.
-
-Semua ambang dan CF di bawah ini dapat diubah (dan diubah juga lewat panel samping aplikasi).
-Ambang cuaca adalah ambang lokal untuk prototipe; jelaskan dasar pemilihannya di paper.
 """
 
 PARAM = {
