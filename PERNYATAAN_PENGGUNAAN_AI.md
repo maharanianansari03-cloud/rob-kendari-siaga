@@ -8,6 +8,10 @@ Mata Kuliah: Kecerdasan Buatan
 
 Penulis menggunakan asisten AI (Claude, Anthropic) selama pengerjaan proyek ini. Dokumen ini menjelaskan bagian mana yang dibantu AI dan bagian mana yang dikerjakan penulis, agar penilaian dapat dilakukan secara transparan.
 
+## Alat yang digunakan
+
+Claude (Anthropic), diakses melalui aplikasi Claude, untuk belajar, mencari ide, menulis draf kode dan naskah, serta membantu mencari referensi.
+
 ## Bagian yang dibantu AI
 
 | Bagian | Bentuk bantuan |
@@ -24,6 +28,13 @@ Penulis menggunakan asisten AI (Claude, Anthropic) selama pengerjaan proyek ini.
 - Menjalankan seluruh kode dan notebook, memeriksa angka hasil terhadap keluaran program, dan mengelola repositori serta riwayat commit.
 - Memeriksa dan menyunting naskah, serta memeriksa referensi sebelum dikumpulkan.
 - Menyiapkan poster, presentasi, dan demo, serta menjawab pertanyaan tentang kode, model, dan aturan.
+
+## Cara hasil AI diperiksa
+
+- **Angka:** seluruh angka pada paper dicocokkan dengan keluaran program yang dijalankan penulis (`hasil_evaluasi.csv`, `confusion_matrix_*.csv`, dan notebook). Angka baseline dihitung ulang dengan `hitung_baseline.py` dan cocok dengan hasil di Colab.
+- **Kode:** penulis menjalankan setiap skrip dan aplikasi, serta menguji aturan dengan masukan baru.
+- **Data:** keaslian data diperiksa terhadap API Open-Meteo, dan sebagian variabel dibandingkan dengan data Stasiun Meteorologi Maritim Kendari (Data Online BMKG).
+- **Referensi:** setiap referensi dibuka sendiri oleh penulis melalui DOI atau halaman penerbit, dan judul, penulis, tahun, serta volume dicocokkan dengan daftar pustaka. Referensi yang tidak dapat diverifikasi tidak dipakai.
 
 ## Tanggung jawab
 
