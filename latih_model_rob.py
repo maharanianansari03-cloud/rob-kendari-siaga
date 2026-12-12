@@ -1,15 +1,9 @@
 """
-Latih dan bandingkan dua model untuk memprediksi tingkat siaga rob BESOK di Kendari.
-Pembagian data berdasarkan tahun:
-  - Data latih: 2023, 2024, 2025
-  - Data uji  : 2026 (tidak pernah dilihat model saat dilatih; dipakai untuk evaluasi dan demo)
-
 Masukan : data_rob_kendari_harian.csv (hasil ambil_data_rob_kendari.py)
 Keluaran: hasil_evaluasi.csv, confusion_matrix_*.csv, model_*.joblib, ambang.json,
           data_latih_2023_2025.csv, data_uji_2026.csv
-
-Cara pakai: python latih_model_rob.py
 """
+
 import json
 
 import joblib
